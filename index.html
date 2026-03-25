@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Budget App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1> Smart Budget Banking</h1>
+  <p>Manage your money smarter with Needs, Wants & Savings</p>
+  <button onclick="scrollToSection()">View Project</button>
+</section>
+
+<!-- NAV -->
+<nav class="glass-nav">
+  <a href="#overview">Overview</a>
+  <a href="#features">Features</a>
+  <a href="#dashboard">Dashboard</a>
+</nav>
+
+<!-- OVERVIEW -->
+<section id="overview" class="section">
+  <h2> Project Overview</h2>
+  <div class="cards">
+    <div class="card">
+      <h3> Purpose</h3>
+      <p>Defines system features and budget automation goals.</p>
+    </div>
+    <div class="card">
+      <h3> Scope</h3>
+      <p>Login, budgeting, transactions. No crypto or loans.</p>
+    </div>
+    <div class="card">
+      <h3> Users</h3>
+      <p>Students and beginners managing finances.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section dark">
+  <h2> Core Features</h2>
+
+  <div class="feature-grid">
+    <div onclick="goToFeature('login')">🔐 Secure Login</div>
+    <div onclick="goToFeature('budget')">📊 Auto Budgeting</div>
+    <div onclick="goToFeature('send')">💸 Send Money</div>
+    <div onclick="goToFeature('settings')">⚙️ Custom Percentages</div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section">
+  <h2 class="title">💳 Smart Banking Dashboard</h2>
+
+  <div class="dashboard">
+
+    <!-- LOGIN -->
+    <div class="panel" id="loginPanel">
+      <h3> Account</h3>
+      <p id="status">Not logged in</p>
+
+      <input id="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+
+      <div class="btn-group">
+        <button class="btn primary" onclick="registerUser(email.value, password.value)">Register</button>
+        <button class="btn success" onclick="loginUser(email.value, password.value)">Login</button>
+        <button class="btn danger" onclick="logoutUser()">Logout</button>
+      </div>
+    </div>
+
+    <!-- BUDGET -->
+    <div class="panel" id="budgetPanel">
+      <h3> Budget Control</h3>
+
+      <input id="amount" placeholder="Enter Amount">
+
+      <button class="btn primary full" onclick="autoAllocate(Number(amount.value))">
+        ➕ Add & Auto Allocate
+      </button>
+
+      <button class="btn outline full" onclick="viewBudgetSummary()">
+         View Summary
+      </button>
+    </div>
+
+    <!-- TRANSACTIONS -->
+    <div class="panel" id="transactionPanel">
+      <h3> Transactions</h3>
+
+      <input id="receiver" placeholder="Receiver Email">
+
+      <button class="btn success full" onclick="sendMoney(receiver.value, Number(amount.value))">
+        Send Money
+      </button>
+
+      <button class="btn outline full" onclick="viewTransactionHistory()">
+        View History
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Smart Budget App | BSIT Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

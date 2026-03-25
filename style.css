@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  text-align: center;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* NAV */
+.glass-nav {
+  position: sticky;
+  top: 0;
+  background: #1e293b;
+  padding: 10px;
+  text-align: center;
+}
+
+.glass-nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+}
+
+/* SECTION */
+.section {
+  padding: 40px;
+}
+
+.dark {
+  background: #1e293b;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* FEATURES */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.feature-grid div {
+  background: #334155;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.panel {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* INPUT */
+.panel input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: none;
+  background: #334155;
+  color: white;
+}
+
+/* BUTTON */
+.btn {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary { background: #3b82f6; }
+.success { background: #22c55e; }
+.danger { background: #ef4444; }
+
+.outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.full { width: 100%; }
+
+.btn-group {
+  display: flex;
+  gap: 5px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
